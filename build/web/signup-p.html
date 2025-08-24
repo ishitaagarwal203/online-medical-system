@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Patient Registration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #e6f0ff, #ffffff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .register-container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      width: 350px;
+    }
+
+    .register-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #1E3A8A;
+      font-size: 24px;
+    }
+
+    .register-container label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 600;
+      color: #333;
+      font-size: 14px;
+    }
+
+    .register-container input,
+    .register-container textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 14px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 13px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .register-container input:focus,
+    .register-container textarea:focus {
+      border-color: #2563EB;
+      box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+    }
+
+    .register-container textarea {
+      resize: none;
+      height: 70px;
+    }
+
+    .register-container input[type="submit"] {
+      background: #2563EB;
+      color: #fff;
+      border: none;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+      border-radius: 20px;
+      padding: 10px;
+    }
+
+    .register-container input[type="submit"]:hover {
+      background: #1E40AF;
+    }
+
+    .register-container .links {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .register-container .links a {
+      text-decoration: none;
+      color: #2563EB;
+      font-size: 13px;
+    }
+
+    .register-container .links a:hover {
+      color: #1E40AF;
+      text-decoration: underline;
+    }
+    .error {
+      color: red;
+      font-size: 12px;
+      margin-top: -10px;
+      margin-bottom: 10px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="register-container">
+    <h2>Patient Registration</h2>
+    <form method="post" action="signuppt" onsubmit="return validateForm()">
+      <label>Email ID:</label>
+      <input type="email" name="email" required>
+
+      <label>Password:</label>
+      <input type="password" id="password" name="password" required>
+
+      <label>Confirm Password:</label>
+      <input type="password" id="confirmPassword" required>
+      <div class="error" id="errorMsg">⚠ Passwords do not match</div>
+
+      <label>Full Name:</label>
+      <input type="text" name="name" required>
+
+      <label>Contact No:</label>
+      <input type="tel" name="contactNo" required pattern="[0-9]{10}" placeholder="10-digit number">
+
+      <label>Address:</label>
+      <textarea name="address" required></textarea>
+
+      <input type="submit" value="Register">
+    </form>
+    <div class="links">
+      <a href="login-p.html">Already have an account? Login</a>
+    </div>
+  </div>
+
+  <script>
+    function validateForm() {
+      const password = document.getElementById("password").value;
+      const confirmPassword = document.getElementById("confirmPassword").value;
+      const errorMsg = document.getElementById("errorMsg");
+
+      if (password !== confirmPassword) {
+        errorMsg.style.display = "block";
+        return false;
+      } else {
+        errorMsg.style.display = "none";
+        return true;
+      }
+    }
+  </script>
+</body>
+</html>
