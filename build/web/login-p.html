@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,8 +19,17 @@
             height: 100vh;
         }
 
+        .login-logo {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
         .login-container {
-            background: #ffffff;
+            background: #fbf8f1;
             padding: 40px;
             border-radius: 20px;
             box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
@@ -30,7 +40,7 @@
         .login-container h1 {
             font-size: 24px;
             margin-bottom: 25px;
-            color: #1E3A8A; 
+            color: #1E3A8A;
         }
 
         .login-container label {
@@ -73,7 +83,8 @@
         }
 
         .login-container input[type="reset"] {
-            background: #E11D48; /* red for reset */
+            background: #E11D48;
+            /* red for reset */
         }
 
         .login-container input[type="submit"]:hover {
@@ -104,8 +115,10 @@
         }
     </style>
 </head>
+
 <body>
     <div class="login-container">
+        <img src="images/logo.jpg" alt="Logo" class="login-logo">
         <h1>Welcome to Login Page</h1>
         <form method="post" action="loginpt">
             <label for="email">Email Id</label>
@@ -116,8 +129,12 @@
 
             <div style="display:flex; justify-content:space-between;">
                 <input type="submit" value="Login">
-                <input type="reset" value="Reset">
+                <button type="button" onclick="window.location.href='home.html'"
+                    style="width:48%; padding:12px; border:none; border-radius:25px; background:#10B981; color:white; font-weight:600; cursor:pointer; transition:background 0.3s ease;">
+                    Go to Home
+                </button>
             </div>
+
         </form>
 
         <div class="links">
@@ -126,4 +143,5 @@
         </div>
     </div>
 </body>
+
 </html>

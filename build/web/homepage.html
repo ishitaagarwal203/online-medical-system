@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cura - Patient Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="homepage.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Cura</div>
+        <div class="nav-buttons">
+            <button onclick="location.href='profile.html'">Profile</button>
+            <button onclick="location.href='login-p.html'">Logout</button>
+        </div>
+    </nav>
+
+
+    <!-- Main Container -->
+    <div class="container">
+        <header>
+            <h1>Welcome, Patient</h1>
+            <p>Manage your health easily with Cura</p>
+        </header>
+
+        <div class="options-grid">
+            <div class="card" onclick="location.href='check-disease.html'">
+                <div class="card-img">
+                    <img src="images/checkDs.jpg" alt="Check Disease">
+                </div>
+                <h3>Check Disease</h3>
+                <p>Analyze your symptoms and get insights quickly.</p>
+            </div>
+            <div class="card" onclick="location.href='book-appointment.html'">
+                <div class="card-img">
+                    <img src="images/appointment.jpg" alt="Book Appointment">
+                </div>
+                <h3>Book Appointment</h3>
+                <p>Schedule appointments with your preferred doctor easily.</p>
+            </div>
+            <div class="card" onclick="location.href='emergency.html'">
+                <div class="card-img">
+                    <img src="images/emergency.jpg" alt="Call Emergency">
+                </div>
+                <h3>Call Emergency</h3>
+                <p>Contact emergency services instantly.</p>
+            </div>
+            <div class="card" onclick="location.href='buy-medicines.html'">
+                <div class="card-img">
+                    <img src="images/medicine.jpg" alt="Buy Medicines">
+                </div>
+                <h3>Buy Medicines</h3>
+                <p>Order your medicines online quickly and safely.</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

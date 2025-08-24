@@ -46,8 +46,7 @@ public class signuppt extends HttpServlet
                 int x = stmt.executeUpdate(q1);
                 
                 if(x > 0) {
-                    pwl.println("<html><body>Registration success<br>"
-                                + "<a href='login-p.html'>Go to LogIn Page</a></body></html>");
+                    res.sendRedirect("homepage.html");
                 } else {
                     pwl.println("Registration unsuccess");
                 }
