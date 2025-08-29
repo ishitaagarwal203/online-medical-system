@@ -8,6 +8,14 @@
         <servlet-name>signuppt</servlet-name>
         <servlet-class>signuppt</servlet-class>
     </servlet>
+    <servlet>
+        <servlet-name>SendOtpServlet</servlet-name>
+        <servlet-class>SendOtpServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>VerifyOtpServlet</servlet-name>
+        <servlet-class>VerifyOtpServlet</servlet-class>
+    </servlet>
     <servlet-mapping>
         <servlet-name>loginpt</servlet-name>
         <url-pattern>/loginpt</url-pattern>
@@ -15,6 +23,14 @@
     <servlet-mapping>
         <servlet-name>signuppt</servlet-name>
         <url-pattern>/signuppt</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>SendOtpServlet</servlet-name>
+        <url-pattern>/SendOtpServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>VerifyOtpServlet</servlet-name>
+        <url-pattern>/VerifyOtpServlet</url-pattern>
     </servlet-mapping>
     <session-config>
         <session-timeout>
