@@ -2,16 +2,14 @@
 <project-private xmlns="http://www.netbeans.org/ns/project-private/1">
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
-<<<<<<< HEAD
         <group>
             <file>file:/C:/Users/Ishita/Desktop/Online%20Medic%20System/web/login-p.html</file>
+            <file>file:/C:/Users/Ishita/Desktop/Online%20Medic%20System/web/homepage.css</file>
             <file>file:/C:/Users/Ishita/Desktop/Online%20Medic%20System/web/homepage.html</file>
             <file>file:/C:/Users/Ishita/Desktop/Online%20Medic%20System/web/home.html</file>
-            <file>file:/C:/Users/Ishita/Desktop/Online%20Medic%20System/src/java/loginpt.java</file>
-            <file>file:/C:/Users/Ishita/Desktop/Online%20Medic%20System/src/java/signuppt.java</file>
+            <file>file:/C:/Users/Ishita/Desktop/Online%20Medic%20System/src/java/EmergencyRequestServlet.java</file>
+            <file>file:/C:/Users/Ishita/Desktop/Online%20Medic%20System/web/emergency.html</file>
+            <file>file:/C:/Users/Ishita/Desktop/Online%20Medic%20System/src/java/SendOtpServlet.java</file>
         </group>
-=======
-        <group/>
->>>>>>> 84c32b04078b2eb7b95139c61af4cefde5f6d5b8
     </open-files>
 </project-private>

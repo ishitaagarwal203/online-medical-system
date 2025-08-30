@@ -16,6 +16,10 @@
         <servlet-name>VerifyOtpServlet</servlet-name>
         <servlet-class>VerifyOtpServlet</servlet-class>
     </servlet>
+    <servlet>
+        <servlet-name>EmergencyRequestServlet</servlet-name>
+        <servlet-class>EmergencyRequestServlet</servlet-class>
+    </servlet>
     <servlet-mapping>
         <servlet-name>loginpt</servlet-name>
         <url-pattern>/loginpt</url-pattern>
@@ -31,6 +35,10 @@
     <servlet-mapping>
         <servlet-name>VerifyOtpServlet</servlet-name>
         <url-pattern>/VerifyOtpServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>EmergencyRequestServlet</servlet-name>
+        <url-pattern>/EmergencyRequestServlet</url-pattern>
     </servlet-mapping>
     <session-config>
         <session-timeout>
