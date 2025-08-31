@@ -18,9 +18,12 @@ public class loginpt extends HttpServlet {
             String q1 = "select * from signin_patients where email='" + uid + "' and password='"+pass+"'";
             ResultSet rs = stmt.executeQuery(q1);
             if (rs.next()) {
-               pw1.println("Welcome "+rs.getString(3));
+               res.sendRedirect("homepage.html");
             } else {
-                pw1.println("Login failed");
+                 pw1.println("<script type='text/javascript'>");
+                pw1.println("alert('Login failed. Invalid email or password.');");
+                pw1.println("window.location='login-p.html';");
+                pw1.println("</script>");
             }
             con.close();
         } catch (Exception e) {
