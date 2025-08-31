@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Symptom Checker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f0f4f8;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .container {
+      background: #fbf8f1;
+      padding: 40px 35px;
+      border-radius: 20px;
+      box-shadow: 0px 12px 30px rgba(0,0,0,0.12);
+      max-width: 750px;
+      width: 100%;
+    }
+
+    .logo {
+      display: block;
+      margin: 0 auto 20px auto;
+      width: 120px;
+      height: auto;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1a797f;
+      margin-bottom: 8px;
+      font-size: 2rem;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #475467;
+      margin-bottom: 30px;
+      font-size: 1rem;
+    }
+
+    .symptom-group {
+      margin-bottom: 20px;
+      padding: 20px;
+      background: #f9fbfd;
+      border-radius: 15px;
+      border: 1px solid #e0e6ed;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .symptom-group:hover {
+      transform: translateY(-3px);
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .symptom-group h2 {
+      font-size: 1.2rem;
+      color: #1a797f;
+      margin-bottom: 12px;
+    }
+
+    label {
+      display: block;
+      margin: 8px 0;
+      font-size: 15px;
+      color: #333;
+      cursor: pointer;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 10px;
+      accent-color: #1a797f;
+      cursor: pointer;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      background: #1a797f;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background: #16686d;
+      transform: translateY(-2px);
+    }
+    .note {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #555;
+      text-align: center;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <img src="./images/logo.jpg" alt="Cura Logo" class="logo">
+
+    <h1>Online Symptom Checker</h1>
+    <p class="subtitle">Select your symptoms below and we'll suggest possible conditions and the right doctor to visit.</p>
+
+    <form action="CheckDiseaseServ" method="post">
+
+      <div class="symptom-group">
+        <h2>General</h2>
+        <label><input type="checkbox" name="symptoms" value="fever"> Fever (infection, flu, dengue)</label>
+        <label><input type="checkbox" name="symptoms" value="fatigue"> Fatigue (anemia, thyroid disorder, diabetes)</label>
+        <label><input type="checkbox" name="symptoms" value="weight loss"> Unexplained Weight Loss (diabetes, cancer, TB)</label>
+      </div>
+
+      <div class="symptom-group">
+        <h2>Heart & Lungs</h2>
+        <label><input type="checkbox" name="symptoms" value="chest pain"> Chest Pain (angina, heart attack, pneumonia)</label>
+        <label><input type="checkbox" name="symptoms" value="short breath"> Shortness of Breath (asthma, COPD, heart failure)</label>
+        <label><input type="checkbox" name="symptoms" value="cough blood"> Coughing Blood (TB, lung infection, cancer)</label>
+      </div>
+
+      <div class="symptom-group">
+        <h2>Brain & Nerves</h2>
+        <label><input type="checkbox" name="symptoms" value="headache"> Severe Headache (migraine, hypertension, meningitis)</label>
+        <label><input type="checkbox" name="symptoms" value="dizziness"> Dizziness/Balance Issues (vertigo, low BP, ear infection)</label>
+        <label><input type="checkbox" name="symptoms" value="seizure"> Seizures (epilepsy, brain injury)</label>
+        <label><input type="checkbox" name="symptoms" value="memory loss"> Memory Loss (dementia, Alzheimer’s)</label>
+      </div>
+
+      <div class="symptom-group">
+        <h2>Digestive System</h2>
+        <label><input type="checkbox" name="symptoms" value="abdominal pain"> Abdominal Pain (ulcer, gallstones, appendicitis)</label>
+        <label><input type="checkbox" name="symptoms" value="vomiting"> Vomiting/Nausea (food poisoning, gastritis, pregnancy)</label>
+        <label><input type="checkbox" name="symptoms" value="diarrhea"> Diarrhea (infection, IBS)</label>
+        <label><input type="checkbox" name="symptoms" value="constipation"> Constipation (dehydration, colon issues)</label>
+        <label><input type="checkbox" name="symptoms" value="blood stool"> Blood in Stool (ulcer, hemorrhoids, cancer)</label>
+      </div>
+
+      <div class="symptom-group">
+        <h2>Skin & Allergies</h2>
+        <label><input type="checkbox" name="symptoms" value="rash"> Rash (allergy, eczema, infection)</label>
+        <label><input type="checkbox" name="symptoms" value="itching"> Itching (allergy, liver disorder, skin condition)</label>
+        <label><input type="checkbox" name="symptoms" value="acne"> Acne/Spots (hormonal imbalance, skin infection)</label>
+      </div>
+
+      <div class="symptom-group">
+        <h2>Eyes, Ears & Throat</h2>
+        <label><input type="checkbox" name="symptoms" value="blurred vision"> Blurred Vision (refractive error, diabetes, glaucoma)</label>
+        <label><input type="checkbox" name="symptoms" value="eye pain"> Eye Pain (infection, glaucoma, migraine)</label>
+        <label><input type="checkbox" name="symptoms" value="hearing loss"> Hearing Loss (ear infection, age-related)</label>
+        <label><input type="checkbox" name="symptoms" value="sore throat"> Sore Throat (tonsillitis, viral infection)</label>
+      </div>
+
+      <div class="symptom-group">
+        <h2>Bones & Joints</h2>
+        <label><input type="checkbox" name="symptoms" value="back pain"> Back Pain (disc issue, arthritis, strain)</label>
+        <label><input type="checkbox" name="symptoms" value="joint pain"> Joint Pain (arthritis, gout, injury)</label>
+        <label><input type="checkbox" name="symptoms" value="fracture"> Bone Injury/Fracture</label>
+      </div>
+
+      <div class="symptom-group">
+        <h2>Women’s Health</h2>
+        <label><input type="checkbox" name="symptoms" value="period pain"> Severe Period Pain (PCOS, endometriosis)</label>
+        <label><input type="checkbox" name="symptoms" value="pregnancy"> Pregnancy Issues</label>
+        <label><input type="checkbox" name="symptoms" value="irregular periods"> Irregular Periods (hormonal imbalance, thyroid)</label>
+      </div>
+
+      <div class="note">
+        ⚠️ <b>Disclaimer:</b> This tool provides general guidance. Please consult a certified doctor for an accurate diagnosis.
+      </div>
+
+      <button type="submit">Find My Doctor</button>
+    </form>
+  </div>
+</body>
+</html>

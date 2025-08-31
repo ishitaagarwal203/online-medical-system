@@ -20,6 +20,14 @@
         <servlet-name>EmergencyRequestServlet</servlet-name>
         <servlet-class>EmergencyRequestServlet</servlet-class>
     </servlet>
+    <servlet>
+        <servlet-name>CheckDiseaseServlet</servlet-name>
+        <servlet-class>CheckDiseaseServlet.CheckDiseaseServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>CheckDiseaseServ</servlet-name>
+        <servlet-class>CheckDiseaseServ</servlet-class>
+    </servlet>
     <servlet-mapping>
         <servlet-name>loginpt</servlet-name>
         <url-pattern>/loginpt</url-pattern>
@@ -39,6 +47,14 @@
     <servlet-mapping>
         <servlet-name>EmergencyRequestServlet</servlet-name>
         <url-pattern>/EmergencyRequestServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>CheckDiseaseServlet</servlet-name>
+        <url-pattern>/CheckDiseaseServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>CheckDiseaseServ</servlet-name>
+        <url-pattern>/CheckDiseaseServ</url-pattern>
     </servlet-mapping>
     <session-config>
         <session-timeout>
